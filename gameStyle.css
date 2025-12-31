@@ -1,0 +1,622 @@
+ .hide{
+        display: none;
+    }
+    .show{
+        display: block;
+    }
+  
+      body{
+        margin: 0;
+        background: #000;
+        overflow: hidden;
+         cursor: url(images/menu/cursor.png),default;
+        
+    } 
+    video{  /*video*/
+        width: 100%;
+        height: 100%;
+       display: none;     
+    }
+
+    #stage{
+        width:1200px;
+        height:710px;
+        margin: 0px auto;
+        /* border: 1px solid #000; */
+        background: url(gif/MenuBack_2.5.gif) no-repeat 50%;
+        background-size: 110%;
+        display: block;
+    }
+    #stage>#stgMenu{
+        width: 100%;
+        height: 100%;
+        display: block;
+        /* border: 1px solid blue; */
+    }
+    #stage>#stgMenu >#menuMaket{
+         width: 500px ;
+        height: 300px;
+        margin: 10px auto;
+        /* border: 1px solid red; */
+    }
+
+    #stage>#stgMenu >#optionMenuMaket{
+        width: 1100px;
+        height: 650px;
+        margin: 0px auto;
+        border: 1px solid rgba(255, 255, 255, 0);
+    }
+
+     #stgGame >#gameOptionMenuMaket{
+        width:1100px;
+        height:550px;
+        margin: 0 auto;
+        backdrop-filter:blur(5px);
+        z-index: 2000;
+        /* display: block; */
+        /* border: 1px solid blue; */
+   }
+
+/* keyboard */
+
+ #stgGame >#gameOptionMenuMaket>#KeyboardGM{
+     width: 500px;
+     height: 450px;
+     margin: 0 auto;
+    /* border: 1px solid white; */
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    backdrop-filter:blur(20px);
+
+  }
+
+   #stage>#stgMenu>#optionMenuMaket>#KeyboardSG{
+    width: 500px;
+     height: 450px;
+     margin: 50px auto;
+    /* border: 1px solid white; */
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    
+   }
+    #stage>#stgMenu>#optionMenuMaket>#KeyboardSG>.navar,
+    #stgGame >#gameOptionMenuMaket>#KeyboardGM>.navar{
+    width: 100%;
+    height: 60px;
+    margin: 10px auto;
+    /* border: 1px solid red; */
+    background: url(images/optionMenu/upMenuOption.png) no-repeat 49%;
+    background-size: 80% 300%;
+
+    }
+    #stage>#stgMenu>#optionMenuMaket>#KeyboardSG>.button,
+    #stgGame >#gameOptionMenuMaket>#KeyboardGM>.button{
+        /* border: 1px solid white; */
+        width: 49%;
+        height: 63px;
+        color:white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 25px;
+        line-height: 50px;
+        text-indent: 20px;
+    }
+    #stage>#stgMenu>#optionMenuMaket>#KeyboardSG>.button>img,
+     #stgGame >#gameOptionMenuMaket>#KeyboardGM>.button>img{
+        width: 50px;
+        height: 90%;
+        margin-right: 20px;
+     }
+     #stage>#stgMenu>#optionMenuMaket>#KeyboardSG>.button.bt6>img,
+      #stgGame >#gameOptionMenuMaket>#KeyboardGM>.button.bt6>img{
+        width: 100px;
+      }
+ #stage>#stgMenu>#optionMenuMaket>#KeyboardSG>#backtapp,     
+ #stgGame >#gameOptionMenuMaket>#KeyboardGM>#backtap{
+     width: 200px;
+     height: 50px;
+     /* border: 1px solid blue; */
+     margin: 0 auto;
+     color: white;
+     text-align: center;
+     line-height: 50px;
+     font-size: 30px;
+     position: relative;
+ }
+ #stage>#stgMenu>#optionMenuMaket>#KeyboardSG>#backtapp:hover>.left,
+ #stgGame >#gameOptionMenuMaket>#KeyboardGM>#backtap:hover>.left{
+    width: 50px;
+    height: 100%;
+    background: url(images/menu/left.png) no-repeat 50%;
+    background-size: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+ }
+  #stage>#stgMenu>#optionMenuMaket>#KeyboardSG>#backtapp:hover>.right,
+  #stgGame >#gameOptionMenuMaket>#KeyboardGM>#backtap:hover>.right{
+    width: 50px;
+    height: 100%;
+    background: url(images/menu/right.png) no-repeat 50%;
+    background-size: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+ }
+
+   /**/
+
+    #stage>#stgMenu >#banner{
+        width: 800px;
+        height: 280px;
+        /* border: 1px solid blue; */
+        margin: 0px auto;
+        background: url(images/menu/HK.png) no-repeat 50% 40%;
+        background-size:88%;
+        padding-top: 50px;
+       
+    }
+
+    #stage >#stgMenu>#menuMaket>#menu{
+        width: 100% ;
+        height: 100%;
+        /* margin: 50px auto; */
+        /* border: 1px solid red; */
+        display: flex;
+        flex-flow:row wrap;
+        justify-content:center;
+
+    }
+     #stage >#stgMenu >#optionMenuMaket>#optionMenu{
+          width: 600px ;
+        height: 650px;
+        margin: 50px auto;
+        /* border: 1px solid red; */
+        /* display: flex;
+        flex-flow: wrap;
+        justify-content: center; */
+     }
+     #stgGame >#gameOptionMenuMaket>#gameOptionMenu{
+         width: 600px ;
+        height: 850px;
+        margin: 0 auto;
+     }
+
+
+    #stage >#stgMenu>#menuMaket>#menu>.btnMenu,
+    #stage >#stgMenu >#optionMenuMaket>#optionMenu>.btnMenu,
+    #stgGame >#gameOptionMenuMaket>#gameOptionMenu>.btnMenu{
+        width: 300px;
+        height: 30px;
+        /* border: 1px solid green; */
+        color: whitesmoke;
+        text-align: center;
+        font-size: 22px;
+        line-height: 30px;
+        text-decoration: none;
+        position: relative;
+        
+    }
+     #stage >#stgMenu >#optionMenuMaket>#optionMenu>.btnMenu,
+     #stgGame >#gameOptionMenuMaket>#gameOptionMenu>.btnMenu{
+        margin: 20px auto;
+        font-size: 25px;
+      }
+
+    #stage >#stgMenu >#optionMenuMaket>#optionMenu>:last-child,
+    #stgGame >#gameOptionMenuMaket>#gameOptionMenu>:last-child{
+        margin: 100px auto ;
+        display: block;
+    }
+
+
+    #stage >#stgMenu>#menuMaket>#menu>.btnMenu>.left,
+    #stage >#stgMenu >#optionMenuMaket>#optionMenu>.btnMenu>.left,
+    #stgGame >#gameOptionMenuMaket>#gameOptionMenu>.btnMenu>.left{
+        width: 30px;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 30px;
+        background: url(images/menu/left.png) no-repeat 50%;
+        background-size: 120%;
+        /* border: 1px solid white; */
+        display: none;
+        transition: 2s;
+    }
+    #stage >#stgMenu>#menuMaket>#menu>.btnMenu>.right,
+    #stage >#stgMenu >#optionMenuMaket>#optionMenu>.btnMenu>.right,
+    #stgGame >#gameOptionMenuMaket>#gameOptionMenu>.btnMenu>.right{
+        width: 30px;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        right: 30px;
+        background: url(images/menu/right.png) no-repeat 50%;
+        background-size: 120%;
+        /* border: 1px solid white; */
+        display: none;
+         transition: 2s;
+    }
+     #stage >#stgMenu>#menuMaket>#menu>.btnMenu:hover>.right,
+     #stage >#stgMenu >#optionMenuMaket>#optionMenu>.btnMenu:hover>.right,
+     #stgGame >#gameOptionMenuMaket>#gameOptionMenu>.btnMenu:hover>.right,
+     #stage >#stgMenu>#menuMaket>#menu>.btnMenu:hover>.left,
+     #stage >#stgMenu >#optionMenuMaket>#optionMenu>.btnMenu:hover>.left,
+     #stgGame >#gameOptionMenuMaket>#gameOptionMenu>.btnMenu:hover>.left{
+        display: block;
+         transition: 2s;
+     }
+    
+    #stage >#stgMenu>#menuMaket>#menu>#option,
+    #stage >#stgMenu>#menuMaket>#menu>#extras{
+        width:45% ;
+    }
+
+    /* option */
+     
+     #stage >#stgMenu >#optionMenuMaket>#optionMenu>.optionpic,
+    #stgGame >#gameOptionMenuMaket>#gameOptionMenu>.optionpic{
+            width: 180px;
+            height: 30px;
+            background: url(images/optionMenu/option.png) no-repeat 50%;
+            background-size: 70%;
+            /* border: 1px solid white; */
+            margin: 0px auto;
+            padding-top: 100px;
+
+     }
+
+     
+#stage >#stgMenu >#optionMenuMaket>#optionMenu>.navar,
+#stgGame >#gameOptionMenuMaket>#gameOptionMenu>.navar{
+    width: 300px;
+    height: 60px;
+    margin: 10px auto;
+    /* border: 1px solid red; */
+    background: url(images/optionMenu/upMenuOption.png) no-repeat 49%;
+    background-size: 100%;
+}
+
+ /* game */
+
+   #stgGame{
+        width:1200px;
+        height:710px;
+        margin: 0px auto;
+        display: none;
+        z-index: 20;
+        position: relative;
+        overflow:hidden;
+    }
+
+    #stgGame >#trick{
+        width: 550px;
+        height: 50px;
+        /* border: 1px solid white; */
+        position: absolute;
+        bottom: 20px;
+        left: 320px;
+        display: flex;
+        align-items: center;
+        color: white;
+        font-size: 20px;
+        white-space: nowrap;
+        display: none;
+        
+    }
+    #stgGame >#trick>img{
+        width: 50px;
+        height: 30px;
+        margin: 0 5px 0 5px;
+    }
+
+    #stgGame >#healthbar{
+        width: 280px;
+        height: 90px;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        z-index: 50;
+        position: relative;  
+    }
+    
+    #stgGame >#healthbar>#coin{
+        width: 65px;
+        height: 40px;
+        /* border:1px solid white; */
+        position: absolute;
+        top: 70px;
+        left: 80px ;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    #stgGame >#healthbar>#coin>span{
+        font-size: 25px;
+        color: white;
+    }
+   
+    #stgGame >#healthbar>#healthball{
+       width:150px;
+       height: 100%;
+       /* border: 1px solid blue; */
+
+    }
+    #stgGame >#healthbar>#healthpoint{
+        width: 200px;
+        height: 40px;
+        transition: 1s;
+        /* border: 1px solid black; */
+        position: absolute;
+        overflow: hidden;
+        top: 20px;
+        left: 90px;
+    }
+     #stgGame >#healthbar>#healthball >img{
+        width: 100%;
+        height: 100%;
+    }
+    #stgGame >#healthbar>#healthpoint>#HPpoint{
+        width: 200px;
+        height: 30px;
+
+    }
+     #stgGame >#healthbar>#coin>img{
+        width: 60%;
+        height: 90%;
+        /* border: 1px solid blue; */
+     }
+
+    #stgGame >#background{
+        width: 28800px;
+        height: 100%;
+        background: url(images/LevelOne/background03.png) no-repeat;
+        background-size: 50%;
+        position: absolute;
+        left: 0;
+    }
+
+    .transition{
+        transition: 0.8s;
+    }
+
+    #stgGame>#floor{
+
+        width: 1920px;
+        height: 484px;
+        position:absolute;
+        top: 600px;
+    }
+    #stgGame >#knight{
+    width: 150px;
+    height: 150px;
+    transform: translateX(0) translateY(-100px);
+    transition: 0.5s;
+    /* border: 1px solid blue; */
+    background: url(gif/Chars/standGif5.0.gif) no-repeat 50% 20%;
+    background-size: 250%;
+    position: absolute;
+    bottom: 180px;
+    left: 500px;
+   }
+
+   #stgGame>#background >#sosk{
+    width: 118px;
+    height: 85px;
+    z-index: 100;
+    /* border: 1px solid white; */
+    animation:walksoskAnim 3.5s infinite  ;
+    position: absolute;
+    bottom: 174px;
+    left: 3000px;
+   }
+
+
+ /* keyframes */
+
+#knight.bravelyfallingAnim{
+    animation: bravelyfallingAnim 2s;
+}
+
+#knight.deathAnim{
+    animation: deathAnim 5s ; 
+}
+
+#knight.attackAnim{
+    animation: attackAnim 0.4s;
+}
+
+#knight.RjumpAnim{
+    animation: RjumpAnim 0.8s;
+    transition :"1.2s";
+        
+}
+
+#knight.LjumpAnim{
+    animation: LjumpAnim 0.8s;
+    transition : "1.2s";
+    
+}
+
+#knight.walkRightAnim{
+	animation:walkRightAnim 1.3s infinite alternate linear ;	
+}
+#knight.walkLeftAnim{
+	animation:walkLeftAnim 1.3s infinite alternate linear ;	
+}
+
+@keyframes bravelyfallingAnim{
+    0% {background-image: url(Frame/bravelyfalling/bfall1.png);}
+    5% {background-image: url(Frame/bravelyfalling/bfall2.png);}
+    10% {background-image: url(Frame/bravelyfalling/bfall3.png);}
+    15% {background-image: url(Frame/bravelyfalling/bfall4.png);}
+    20% {background-image: url(Frame/bravelyfalling/bfall5.png);}
+    25% {background-image: url(Frame/bravelyfalling/bfall6.png);}
+    30% {background-image: url(Frame/bravelyfalling/bfall7.png);}
+    40% {background-image: url(Frame/bravelyfalling/bfall8.png);}
+    45% {background-image: url(Frame/bravelyfalling/bfall9.png);}
+    50% {background-image: url(Frame/bravelyfalling/bfall10.png);}
+    55% {background-image: url(Frame/bravelyfalling/bfall11.png);}
+    70% {background-image: url(Frame/bravelyfalling/bfall12.png);}
+    75% {background-image: url(Frame/bravelyfalling/bfall13.png);}
+    80% {background-image: url(Frame/bravelyfalling/bfall14.png);}
+    85% {background-image: url(Frame/bravelyfalling/bfall15.png);}
+    90% {background-image: url(Frame/bravelyfalling/bfall16.png);}
+    95% {background-image: url(Frame/bravelyfalling/bfall17.png);}
+    100% {background-image: url(Frame/bravelyfalling/bfall18.png);}
+}
+@keyframes  deathAnim{
+    0% {background-image: url(Frame/death/death1.png);}
+    5% {background-image: url(Frame/death/death2.png);}
+    10% {background-image: url(Frame/death/death3.png);}
+    15% {background-image: url(Frame/death/death4.png);}
+    20% {background-image: url(Frame/death/death5.png);}
+    25% {background-image: url(Frame/death/death6.png);}
+    30% {background-image: url(Frame/death/death7.png);}
+    40% {background-image: url(Frame/death/death8.png);}
+    45% {background-image: url(Frame/death/death9.png);}
+    50% {background-image: url(Frame/death/death10.png);}
+    55% {background-image: url(Frame/death/death11.png);}
+    70% {background-image: url(Frame/death/death12.png);}
+    75% {background-image: url(Frame/death/death13.png);}
+    80% {background-image: url(Frame/death/death14.png);}
+    85% {background-image: url(Frame/death/death15.png);}
+    90% {background-image: url(Frame/death/death16.png);}
+    95% {background-image: url(Frame/death/death17.png);}
+    100% {background-image: url(Frame/death/death18.png);}
+}
+
+@keyframes RjumpAnim{
+    0% {background-image: url(Frame/Rjump/Rjump2.png);}
+    5% {background-image: url(Frame/Rjump/Rjump3.png);}
+    10% {background-image: url(Frame/Rjump/Rjump4.png);}
+    15% {background-image: url(Frame/Rjump/Rjump5.png);}
+    20% {background-image: url(Frame/Rjump/Rjump6.png);}
+    25% {background-image: url(Frame/Rjump/Rjump7.png);}
+    30% {background-image: url(Frame/Rjump/Rjump8.png);}
+    35% {background-image: url(Frame/Rjump/Rjump9.png);}
+    40% {background-image: url(Frame/Rjump/Rjump10.png);}
+   45% {background-image: url(Frame/Rjump/Rjump11.png);}
+   50% {background-image: url(Frame/Rjump/Rjump12.png);}
+    55% {background-image: url(Frame/Rjump/Rjump13.png);}
+    60% {background-image: url(Frame/Rjump/Rjump14.png);}
+    65% {background-image: url(Frame/Rjump/Rjump15.png);}
+    70% {background-image: url(Frame/Rjump/Rjump16.png);}
+    75% {background-image: url(Frame/Rjump/Rjump17.png);}
+   80% {background-image: url(Frame/Rjump/Rjump18.png);}
+    85% {background-image: url(Frame/Rjump/Rjump19.png);}
+     90% {background-image: url(Frame/Rjump/Rjump19.png);}
+    95% {background-image: url(Frame/Rjump/Rjump19.png);}
+    100% {background-image: url(Frame/Rjump/Rjump20.png);}
+    
+}
+@keyframes LjumpAnim{
+    0% {background-image: url(Frame/Ljump/Ljump2.png);}
+    5% {background-image: url(Frame/Ljump/Ljump3.png);}
+    10% {background-image: url(Frame/Ljump/Ljump4.png);}
+    15% {background-image: url(Frame/Ljump/Ljump5.png);}
+    20% {background-image: url(Frame/Ljump/Ljump6.png);}
+    25% {background-image: url(Frame/Ljump/Ljump7.png);}
+    30% {background-image: url(Frame/Ljump/Ljump8.png);}
+    35% {background-image: url(Frame/Ljump/Ljump9.png);}
+    40% {background-image: url(Frame/Ljump/Ljump10.png);}
+    45% {background-image: url(Frame/Ljump/Ljump11.png);}
+    50% {background-image: url(Frame/Ljump/Ljump12.png);}
+    55% {background-image: url(Frame/Ljump/Ljump13.png);}
+    60% {background-image: url(Frame/Ljump/Ljump14.png);}
+    65% {background-image: url(Frame/Ljump/Ljump15.png);}
+    70% {background-image: url(Frame/Ljump/Ljump16.png);}
+    75% {background-image: url(Frame/Ljump/Ljump17.png);}
+    80% {background-image: url(Frame/Ljump/Ljump18.png);}
+    85% {background-image: url(Frame/Ljump/Ljump19.png);}
+    90% {background-image: url(Frame/Ljump/Ljump19.png);}
+    95% {background-image: url(Frame/Ljump/Ljump19.png);}
+    100% {background-image: url(Frame/Ljump/Ljump20.png);}
+}
+
+
+@keyframes attackAnim {
+    0% {background-image: url(Frame/attack/attack1.png);}
+    20% {background-image: url(Frame/attack/attack2.png);}
+    40% {background-image: url(Frame/attack/attack3.png);}
+    60% {background-image: url(Frame/attack/attack4.png);}
+    80% {background-image: url(Frame/attack/attack5.png);}
+    100% {background-image: url(Frame/attack/attack9.png);}	
+}
+
+@keyframes walkLeftAnim {
+	0% {background-image: url(Frame/Lmove/Lmove6.png);}	
+	5% {background-image: url(Frame/Lmove/Lmove7.png);}	
+	10% {background-image: url(Frame/Lmove/Lmove8.png);}	
+	15% {background-image: url(Frame/Lmove/Lmove9.png);}	
+	20% {background-image: url(Frame/Lmove/Lmove10.png);}	
+	25% {background-image: url(Frame/Lmove/Lmove15.png);}	
+	30% {background-image: url(Frame/Lmove/Lmove16.png);}	
+	35% {background-image: url(Frame/Lmove/Lmove17.png);}	
+	40% {background-image: url(Frame/Lmove/Lmove18.png);}	
+	45% {background-image: url(Frame/Lmove/Lmove19.png);}	
+	50% {background-image: url(Frame/Lmove/Lmove20.png);}	
+	55% {background-image: url(Frame/Lmove/Lmove21.png);}	
+	60% {background-image: url(Frame/Lmove/Lmove22.png);}	
+	65% {background-image: url(Frame/Lmove/Lmove23.png);}
+    70% {background-image: url(Frame/Lmove/Lmove18.png);}	
+	75% {background-image: url(Frame/Lmove/Lmove19.png);}	
+	80% {background-image: url(Frame/Lmove/Lmove20.png);}	
+	85% {background-image: url(Frame/Lmove/Lmove21.png);}	
+	95% {background-image: url(Frame/Lmove/Lmove22.png);}	
+	100% {background-image: url(Frame/Lmove/Lmove23.png);}		
+	}
+
+@keyframes walkRightAnim {
+    0% {background-image: url(Frame/Rmove/Rmove11.png);}	
+	5% {background-image: url(Frame/Rmove/Rmove12.png);}	
+	10% {background-image: url(Frame/Rmove/Rmove13.png);}	
+	15% {background-image: url(Frame/Rmove/Rmove14.png);}	
+	20% {background-image: url(Frame/Rmove/Rmove15.png);}	
+	25% {background-image: url(Frame/Rmove/Rmove16.png);}	
+	30% {background-image: url(Frame/Rmove/Rmove17.png);}	
+	35% {background-image: url(Frame/Rmove/Rmove18.png);}	
+	40% {background-image: url(Frame/Rmove/Rmove19.png);}	
+	45% {background-image: url(Frame/Rmove/Rmove20.png);}
+    50% {background-image: url(Frame/Rmove/Rmove11.png);}	
+	55% {background-image: url(Frame/Rmove/Rmove12.png);}	
+	60% {background-image: url(Frame/Rmove/Rmove13.png);}	
+	65% {background-image: url(Frame/Rmove/Rmove14.png);}	
+	70% {background-image: url(Frame/Rmove/Rmove15.png);}	
+	75% {background-image: url(Frame/Rmove/Rmove16.png);}	
+	80% {background-image: url(Frame/Rmove/Rmove17.png);}	
+	85% {background-image: url(Frame/Rmove/Rmove18.png);}	
+	95% {background-image: url(Frame/Rmove/Rmove19.png);}	
+	100% {background-image: url(Frame/Rmove/Rmove20.png);}		
+}
+
+
+/* sosk keyframes */
+
+@keyframes walksoskAnim{
+    0%{background-image: url(Frame/Lsosk/Lsosk01.png);transform:translatex(-10px);}
+    5%{background-image: url(Frame/Lsosk/Lsosk02.png);transform:translatex(-20px);}
+    10%{background-image: url(Frame/Lsosk/Lsosk03.png);transform:translatex(-30px);}
+    15%{background-image: url(Frame/Lsosk/Lsosk04.png);transform:translatex(-40px);}
+    20%{background-image: url(Frame/Lsosk/Lsosk05.png);transform:translatex(-50px);}
+    25%{background-image: url(Frame/Lsosk/Lsosk06.png);transform:translatex(-60px);}
+    30%{background-image: url(Frame/Lsosk/Lsosk07.png);transform:translatex(-70px);}
+    35%{background-image: url(Frame/Lsosk/Lsosk08.png);transform:translatex(-80px);}
+    40%{background-image: url(Frame/Lsosk/Lsosk09.png);transform:translatex(-90px);}
+    45%{background-image: url(Frame/Lsosk/Lsosk010.png);transform:translatex(-100px);}
+    50%{background-image: url(Frame/Rsosk/Rsosk01.png);transform:translatex(-90px);}
+    55%{background-image: url(Frame/Rsosk/Rsosk02.png);transform:translatex(-80px);}
+    60%{background-image: url(Frame/Rsosk/Rsosk03.png);transform:translatex(-70px);}
+    65%{background-image: url(Frame/Rsosk/Rsosk04.png);transform:translatex(-60px);}
+    70%{background-image: url(Frame/Rsosk/Rsosk05.png);transform:translatex(-50px);}
+    75%{background-image: url(Frame/Rsosk/Rsosk06.png);transform:translatex(-40px);}
+    80%{background-image: url(Frame/Rsosk/Rsosk07.png);transform:translatex(-30px);}
+    85%{background-image: url(Frame/Rsosk/Rsosk08.png);transform:translatex(-20px);}
+    95%{background-image: url(Frame/Rsosk/Rsosk09.png);transform:translatex(-10px);}
+    100%{background-image: url(Frame/Rsosk/Rsosk010.png);transform:translatex(0px);}
+}

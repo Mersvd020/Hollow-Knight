@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hollow KNIGHT</title>
+
+<Style>
+    .hide{
+        display: none;
+    }
+    .show{
+        display: block;
+    }
+    body{
+        margin: 0;
+        background: #000;
+        overflow: hidden;
+         cursor: url(images/menu/cursor.png),default;
+        
+    } 
+    video{  /*video*/
+        width: 100%;
+        height: 100%;
+       display: none;     
+    }
+    #stage{
+        width:100%;
+        height:1000px;
+        border: 1px solid #000;
+        background: url(gif/MenuBack_2.4.gif) no-repeat;
+        background-size: 100%;
+        display: block;
+       
+        
+       
+    }
+    #stgMenu{
+        width: 100%;
+        height: 100%;
+        display: block;
+    }
+
+    #stage>#stgMenu >.banner{
+        width: 900px;
+        height: 350px;
+        /* border: 1px solid blue; */
+        margin: 30px auto;
+        background: url(images/menu/HK.png) no-repeat 50% 40%;
+        background-size:90%;
+       
+    }
+
+    #stage >#stgMenu>#menu{
+        width: 500px ;
+        height: 300px;
+        margin: 50px auto;
+        /* border: 1px solid red; */
+        display: flex;
+        flex-flow:row wrap;
+        justify-content:center;
+
+    }
+    #stage >#stgMenu>#menu>.btnMenu{
+        width: 56%;
+        height: 10%;
+        /* border: 1px solid green; */
+        color: whitesmoke;
+        text-align: center;
+        font-size: larger;
+        line-height: 30px;
+        text-decoration: none;
+        position: relative;
+    }
+    #stage >#stgMenu>#menu>.btnMenu>.left{
+        width: 30px;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 30px;
+        background: url(images/menu/left.png) no-repeat 50%;
+        background-size: 120%;
+        /* border: 1px solid white; */
+        display: none;
+        transition: 2s;
+    }
+    #stage >#stgMenu>#menu>.btnMenu>.right{
+        width: 30px;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        right: 30px;
+        background: url(images/menu/right.png) no-repeat 50%;
+        background-size: 120%;
+        /* border: 1px solid white; */
+        display: none;
+         transition: 2s;
+    }
+     #stage >#stgMenu>#menu>.btnMenu:hover>.right,
+     #stage >#stgMenu>#menu>.btnMenu:hover>.left{
+        display: block;
+         transition: 1s;
+     }
+    
+    #stage >#stgMenu>#menu>#option,
+    #stage >#stgMenu>#menu>#extras{
+        width:45% ;
+    }
+
+
+    /* game */
+
+   #stgGame{
+        width:100%;
+        height:1000px;
+        background: url(images/LevelOne/startBackground.png) no-repeat;
+        background-size: 100%;
+        display: none;
+        z-index: 20;
+    }
+
+    #stgGame >#floor{
+        width: 1920px;
+        height: 484px;
+        position:relative;
+        top: 600px;
+    }
+    #knight{
+    width: 150px;
+    height: 150px;
+    transition: 0;
+    transform: translateX(0) translateY(0);
+    /* border: 1px solid white; */
+    background: url("gif/Chars/standGif5.0.gif")no-repeat 50% 20%;
+    background-size: 250%;
+    position: absolute;
+    bottom: 76px;
+    left: 700px;
+}
+
+
+/* keyframes */
+
+
+#knight.attackAnim{
+    animation: attackAnim 0.4s;
+}
+
+#knight.RjumpAnim{
+    animation: RjumpAnim 1.2s;
+
+}
+
+#knight.LjumpAnim{
+    animation: LjumpAnim 1.2s;
+    
+}
+
+#knight.walkRightAnim{
+	animation:walkRightAnim 1s;	
+}
+#knight.walkLeftAnim{
+	animation:walkLeftAnim 1s;	
+}
+
+@keyframes RjumpAnim{
+    0% {background-image: url(Frame/Rjump/Rjump2.png);}
+    5% {background-image: url(Frame/Rjump/Rjump3.png);}
+    10% {background-image: url(Frame/Rjump/Rjump4.png);}
+    15% {background-image: url(Frame/Rjump/Rjump5.png);}
+    20% {background-image: url(Frame/Rjump/Rjump6.png);}
+    25% {background-image: url(Frame/Rjump/Rjump7.png);}
+    30% {background-image: url(Frame/Rjump/Rjump8.png);}
+    35% {background-image: url(Frame/Rjump/Rjump9.png);}
+    40% {background-image: url(Frame/Rjump/Rjump10.png);}
+   45% {background-image: url(Frame/Rjump/Rjump11.png);}
+   50% {background-image: url(Frame/Rjump/Rjump12.png);}
+    55% {background-image: url(Frame/Rjump/Rjump13.png);}
+    60% {background-image: url(Frame/Rjump/Rjump14.png);}
+    65% {background-image: url(Frame/Rjump/Rjump15.png);}
+    70% {background-image: url(Frame/Rjump/Rjump16.png);}
+    75% {background-image: url(Frame/Rjump/Rjump17.png);}
+   80% {background-image: url(Frame/Rjump/Rjump18.png);}
+    85% {background-image: url(Frame/Rjump/Rjump19.png);}
+     90% {background-image: url(Frame/Rjump/Rjump19.png);}
+    95% {background-image: url(Frame/Rjump/Rjump19.png);}
+    100% {background-image: url(Frame/Rjump/Rjump20.png);}
+    
+}
+@keyframes LjumpAnim{
+    0% {background-image: url(Frame/Ljump/Ljump2.png);}
+    5% {background-image: url(Frame/Ljump/Ljump3.png);}
+    10% {background-image: url(Frame/Ljump/Ljump4.png);}
+    15% {background-image: url(Frame/Ljump/Ljump5.png);}
+    20% {background-image: url(Frame/Ljump/Ljump6.png);}
+    25% {background-image: url(Frame/Ljump/Ljump7.png);}
+    30% {background-image: url(Frame/Ljump/Ljump8.png);}
+    35% {background-image: url(Frame/Ljump/Ljump9.png);}
+    40% {background-image: url(Frame/Ljump/Ljump10.png);}
+    45% {background-image: url(Frame/Ljump/Ljump11.png);}
+    50% {background-image: url(Frame/Ljump/Ljump12.png);}
+    55% {background-image: url(Frame/Ljump/Ljump13.png);}
+    60% {background-image: url(Frame/Ljump/Ljump14.png);}
+    65% {background-image: url(Frame/Ljump/Ljump15.png);}
+    70% {background-image: url(Frame/Ljump/Ljump16.png);}
+    75% {background-image: url(Frame/Ljump/Ljump17.png);}
+    80% {background-image: url(Frame/Ljump/Ljump18.png);}
+    85% {background-image: url(Frame/Ljump/Ljump19.png);}
+    90% {background-image: url(Frame/Ljump/Ljump19.png);}
+    95% {background-image: url(Frame/Ljump/Ljump19.png);}
+    100% {background-image: url(Frame/Ljump/Ljump20.png);}
+}
+
+
+@keyframes attackAnim {
+    0% {background-image: url(Frame/attack/attack1.png);}
+    20% {background-image: url(Frame/attack/attack2.png);}
+    40% {background-image: url(Frame/attack/attack3.png);}
+    60% {background-image: url(Frame/attack/attack4.png);}
+    80% {background-image: url(Frame/attack/attack5.png);}
+    100% {background-image: url(Frame/attack/attack9.png);}	
+}
+
+@keyframes walkLeftAnim {
+	0% {background-image: url(Frame/Lmove/Lmove10.png);}
+	10% {background-image: url(Frame/Lmove/Lmove11.png);}
+	20% {background-image: url(Frame/Lmove/Lmove12.png);}
+	30% {background-image: url(Frame/Lmove/Lmove13.png);}
+	40% {background-image: url(Frame/Lmove/Lmove14.png);}
+	50% {background-image: url(Frame/Lmove/Lmove15.png);}
+	60% {background-image: url(Frame/Lmove/Lmove16.png);}
+	80% {background-image: url(Frame/Lmove/Lmove17.png);}
+	100% {background-image: url(Frame/Lmove/Lmove18.png);}	
+	}
+
+@keyframes walkRightAnim {
+	0% {background-image: url(Frame/Rmove/Rmove1.png);}
+	10% {background-image: url(Frame/Rmove/Rmove10.png);}
+	20% {background-image: url(Frame/Rmove/Rmove11.png);}
+	30% {background-image: url(Frame/Rmove/Rmove12.png);}
+	40% {background-image: url(Frame/Rmove/Rmove13.png);}
+	50% {background-image: url(Frame/Rmove/Rmove14.png);}
+	60% {background-image: url(Frame/Rmove/Rmove15.png);}
+	80% {background-image: url(Frame/Rmove/Rmove16.png);}
+	100% {background-image: url(Frame/Rmove/Rmove17.png);}	
+}
+   
+</Style>
+    
+    
+</head>
+<body>
+<audio src="audio/auMusic.aac" id="auMusic"></audio>
+<audio src="audio/auMouseover.mp3" id="auOver"></audio>
+<audio src="audio/auClick.aac" id="auClick"></audio>
+
+<video src="Vid/video.mp4" id="Vid"> </video>
+
+<link rel="icon" href="images/icon.png">
+
+   
+    <div id="stage">
+       
+        <div id="stgMenu">
+            <div class="banner"></div>
+
+            <div id="menu">
+                <div class="btnMenu b1" onclick="btnClick(1)" onmousemove="btnOver(1)" id="begin"><div class="left"></div>Start Game<div class="right"></div></div>
+                <div  class="btnMenu b2" onclick="btnClick(2)" onmousemove="btnOver(2)" id="option"><div class="left"></div>Options<div class="right"></div></div>
+                <div  class="btnMenu b3" onclick="btnClick(3)" onmousemove="btnOver(3)" id="achive"><div class="left"></div>Achivement<div class="right"></div></div>
+                <div   class="btnMenu b4"onclick="btnClick(4)" onmousemove="btnOver(4)"  id="extras"><div class="left"></div>Extras<div class="right"></div></div>
+                <a href=""  class="btnMenu b5"onclick="btnClick(5)" onmousemove="btnOver(5)" id="backBtn" ><div class="left"></div>Quit Game<div class="right"></div></a>
+            </div>
+        </div>
+
+       
+    </div>
+
+     <div id="stgGame">
+           <div id="knight"></div>
+             <div id="floor"></div>
+
+        </div>
+
+</body>
+
+
+<script>
+
+    /* menu */
+
+auMusic.play();
+
+function btnOver(x){
+
+  auOver.play();
+
+}
+
+function btnClick(x){
+    // auClick.play();
+    if(x==1){
+        stage.style.display = "none";
+        Vid.style.display = "block";
+        Vid.play();
+        auMusic.pause();
+       
+        Vid.onclick = function(){
+            Vid.style.display = "none";
+            Vid.pause();
+            stgGame.style.display = "block";
+            
+        }
+
+    } 
+}
+
+/* player movement function */
+
+var pos = 800;
+
+
+function Walk(xLoc){
+
+    let steps = Math.ceil(Math.abs(pos-xLoc)/200);
+    // console.log ("steps =" + steps);
+    // console.log(xLoc);
+    
+    if(pos - xLoc > 0){
+        knight.style.transition = steps + "s";
+        knight.style.animationIterationCount = steps;
+        knight.className = "walkLeftAnim";
+        knight.style.left = xLoc + "px"; 
+        pos = xLoc;
+    }
+    else{
+        knight.style.transition = steps + "s";
+        knight.style.animationIterationCount = steps;
+        knight.className = "walkRightAnim";
+        knight.style.left = xLoc + "px";
+         pos = xLoc;
+    }
+
+  setTimeout(()=>{knight.className = " ";},steps*1000);
+
+  return steps;
+}
+
+
+
+
+/* input */
+
+floor.onclick = (e)=>{
+    Walk(e.pageX);
+    
+}
+
+document.onkeydown = function (e) {
+
+    // attack
+
+    if( e.keyCode == 90 ){
+        knight.className = "attackAnim";
+        setTimeout(() => {
+            knight.className = " ";
+        }, 900);
+    }
+
+    // Rmove
+
+    if( e.keyCode == 39){
+    
+        knight.className = "walkRightAnim";
+        setTimeout(() => {
+            knight.className = " ";
+        }, 2000);
+        knight.style.animationIterationCount = "5";
+        knight.style.transition = "2s";
+        knight.style.left = knight.offsetLeft + 200 + "px";
+     }
+
+     // Lmove
+     
+      if( e.keyCode == 37){
+        knight.className = "walkLeftAnim";
+        setTimeout(() => {
+            knight.className = " ";
+        }, 2000);
+       knight.style.animationIterationCount = "5";
+        knight.style.transition = "2s";
+        knight.style.left = knight.offsetLeft - 200 + "px";
+     }
+
+    //jumpLeft
+
+    if( e.keyCode == 65 ){
+       
+         knight.className = "LjumpAnim";
+        knight.style.transition = "1.2s";
+        knight.style.left =  knight.offsetLeft - 120 + "px";
+        knight.style.transform = "translateX(-30px) translateY(-100px)";
+
+        setTimeout(()=>{
+            knight.style.transform = "translateX(-30px) translateY(15px)";
+        },600);
+        
+        setTimeout(() => {
+            knight.className = " ";
+        }, 1200);
+    }
+    
+    //jumpRight
+
+     if( e.keyCode == 68 ){
+        console.log("jump");
+        
+         knight.className = "RjumpAnim";
+        knight.style.transition = "1.2s";
+        knight.style.left =  knight.offsetLeft + 120 + "px";
+        knight.style.transform = "translateX(30px) translateY(-100px)";
+
+        setTimeout(()=>{
+            knight.style.transform = "translateX(30px) translateY(15px)";
+        },600);
+        
+        setTimeout(() => {
+            knight.className = " ";
+        }, 1200);
+    }
+
+}
+
+
+</script>
+</html>

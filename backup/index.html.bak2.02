@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hollow KNIGHT</title>
+    
+
+    <link rel="icon" href="images/icon.png">
+    <link href="gameStyle.css" rel="stylesheet">
+    
+</head>
+
+<body>
+
+<audio src="audio/auMusic.aac" loop id="auMusic"></audio>
+<audio src="audio/auMouseover.mp3" id="auOver"></audio>
+<audio src="audio/auClick.aac" id="auClick"></audio>
+<audio src="audio/walking.mp3"  id="auwalk"></audio>
+<audio src="audio/attack.mp3" id="auattack"></audio>
+<audio src="audio/herofalling.mp3" id="aufallhero"></audio>
+<audio src="audio/backaudio.mp3" id="auback"></audio>
+<audio src="audio/jump.mp3" id="aujump"></audio>
+<audio src="audio/bloodDeathmp3.mp3" id="auSoskDeath"></audio>
+<audio src="audio/deathknight.mp3" id="audeathknight"></audio>
+<audio src="audio/damageknight.mp3" id="audamageknight"></audio>
+
+
+<video src="Vid/video.mp4" id="Vid"> </video>
+
+   
+    <div id="stage">
+       
+        <div id="stgMenu">
+            <div id="banner"></div>
+          
+            <div id="menuMaket" class="show">
+            <div id="menu" >
+                <div class="btnMenu b1" onclick="btnClick(1)" onmousemove="btnOver(1)" id="begin"><div class="left"></div>Start Game<div class="right"></div></div>
+                <div  class="btnMenu b2" onclick="btnClick(2)" onmousemove="btnOver(2)" id="option"><div class="left"></div>Options<div class="right"></div></div>
+                <div  class="btnMenu b3" onclick="btnClick(3)" onmousemove="btnOver(3)" id="achive"><div class="left"></div>Achivement<div class="right"></div></div>
+                <div   class="btnMenu b4"onclick="btnClick(4)" onmousemove="btnOver(4)"  id="extras"><div class="left"></div>Extras<div class="right"></div></div>
+                <a href=""  class="btnMenu b5"onclick="btnClick(5)" onmousemove="btnOver(5)" id="backBtn" ><div class="left"></div>Quit Game<div class="right"></div></a>
+            </div>
+            </div>
+
+            <div id="optionMenuMaket" class="hide">
+            <div id="optionMenu" >
+                <div class="optionpic" > </div>
+                <div  class="navar" >  </div>
+                <div  class="btnMenu b6" onclick="btnClick(6)" onmousemove="btnOver(6)" id="achive"><div class="left"></div>Game<div class="right"></div></div>
+                <div   class="btnMenu b7"onclick="btnClick(7)" onmousemove="btnOver(7)"  id="extras"><div class="left"></div>audio<div class="right"></div></div>
+                <div   class="btnMenu b8"onclick="btnClick(8)" onmousemove="btnOver(8)"  id="extras"><div class="left"></div>Keyboard<div class="right"></div></div>
+                <a href=""  class="btnMenu b9" onclick="btnClick(9)" onmousemove="btnOver(9)" id="backBtn" ><div class="left"></div>Back<div class="right"></div></a>
+            </div>
+
+             <div id="KeyboardSG" class="hide">
+                <div  class="navar" >  </div>
+                    <div class="button bt1">Left<img src="images/Keyboard/left.png"></div>
+                    <div class="button bt2">Right<img src="images/Keyboard/right.png"></div>
+                    <div class="button bt3">Right Jump<img src="images/Keyboard/rightJump.png"></div>
+                    <div class="button bt4">Left Jump<img src="images/Keyboard/leftJump.png"></div>
+                    <div class="button bt5">Attack<img src="images/Keyboard/attack.png"></div>
+                    <div class="button bt6" >Menu<img src="images/Keyboard/menu.png"></div>
+                    <div id="backtapp" onclick="btnClick(15)">
+                        <div class="left"></div>
+                        Back
+                        <div class="right"></div>
+                    </div>
+             </div>
+            </div>
+
+             
+        </div>
+
+       
+    </div>
+
+     <div id="stgGame">
+
+          <div id="background">
+            <div id="sosk"></div>
+           </div>
+          <div id="healthbar">
+            <div id="healthball"><img src="images/healthBar.png"></div>
+            <div id="healthpoint"><img id="HPpoint" src="images/healthpoint.png"></div> 
+            <div id="coin">
+                <img src="images/coin.png">
+            <span>15</span>
+            </div>
+          </div>
+          <div id="floor"></div>
+           <div id="knight"></div>
+
+            <div id="gameOptionMenuMaket" class="hide">
+            <div id="gameOptionMenu" class="show" >
+                <div class="optionpic" > </div>
+                <div  class="navar" >  </div>
+                <div  class="btnMenu b10" onclick="btnClick(10)" onmousemove="btnOver(10)" ><div class="left"></div>resume<div class="right"></div></div>
+                <div   class="btnMenu b11"onclick="btnClick(11)" onmousemove="btnOver(11)" ><div class="left"></div>audio<div class="right"></div></div>
+                <div   class="btnMenu b12"onclick="btnClick(12)" onmousemove="btnOver(12)"  ><div class="left"></div>Keyboard<div class="right"></div></div>
+                <a href=""  class="btnMenu b13" onclick="btnClick(13)" onmousemove="btnOver(13)" id="backBtn" ><div class="left"></div>Back<div class="right"></div></a>
+
+                </div>
+
+                <div id="KeyboardGM"  class="hide">
+                    <div  class="navar" >  </div>
+                    <div class="button bt1">Left<img src="images/Keyboard/left.png"></div>
+                    <div class="button bt2">Right<img src="images/Keyboard/right.png"></div>
+                    <div class="button bt3">Right Jump<img src="images/Keyboard/rightJump.png"></div>
+                    <div class="button bt4">Left Jump<img src="images/Keyboard/leftJump.png"></div>
+                    <div class="button bt5">Attack<img src="images/Keyboard/attack.png"></div>
+                    <div class="button bt6" >Menu<img src="images/Keyboard/menu.png"></div>
+                    <div id="backtap" onclick="btnClick(14)">
+                        <div class="left"></div>
+                        Back
+                        <div class="right"></div>
+                    </div>
+                     
+                </div>
+            </div>
+
+            <div id="trick">Keyboard buttons section : open optionMenu  <img src="images/Keyboard/menu.png">  >>> Keyboard. </div>
+           
+        </div>
+
+</body>
+
+
+<script>
+
+    /* menu */
+
+auMusic.play();
+
+function btnOver(x){
+
+  auOver.play();
+  
+
+}
+
+Keyboard = document.querySelectorAll(".Keyboard");
+
+function btnClick(x){
+
+    //   auClick.play();
+
+    if(x==1){
+       
+        stage.style.display = "none";
+        Vid.style.display = "block";
+        Vid.play();
+        auMusic.pause();
+
+       
+        Vid.onclick = function(){
+            setTimeout(()=>{
+            trick.style.display = "block";
+            },3000);
+
+            setTimeout(()=>{
+            trick.style.display = "none";
+            },11000);
+
+             Vid.pause();
+            auback.play();
+            Vid.style.display = "none";
+            stgGame.style.display = "block";
+            knight.classList.toggle("bravelyfallingAnim");
+    
+             knight.style.transform = "translateX(0) translateY(-100px)";
+             setTimeout(()=>{
+                knight.style.transform = "translateX(0) translateY(-50px)";
+             },200);
+             setTimeout(()=>{
+                knight.style.transform = "translateX(0) translateY(0px)";
+                aufallhero.play();
+             },400);
+
+        }
+
+    } 
+    if(x==2){
+        menuMaket.className = "hide";
+        optionMenuMaket.className = "show";
+        banner.className = "hide";
+    }
+    if(x == 8){
+        optionMenu.className = "hide";
+        KeyboardSG.className = "show";
+    }
+
+    if(x== 12){
+        gameOptionMenu.className = "hide";
+        KeyboardGM.className = "show";
+        
+    }
+    if(x==14){
+        gameOptionMenu.className = "show";
+        KeyboardGM.className = "hide";
+    }
+    if(x==15){
+        optionMenu.className = "show";
+        KeyboardSG.className = "hide";
+    }
+
+    if(x==10){
+        gameOptionMenuMaket.className = "hide";
+    }
+    
+
+}
+
+
+
+/* player movement function */
+
+// var pos = 800;
+
+
+// function Walk(xLoc){
+//     var backPos = 0;
+//     backPos = backPos + 50;
+//     let steps = Math.ceil(Math.abs(pos-xLoc)/200);
+//     // console.log ("steps =" + steps);
+//     // console.log(xLoc);
+    
+//     if(pos - xLoc > 0){
+//         knight.style.transition = steps + "s";
+//         // background.style.transition = steps + "s";
+//         knight.style.animationIterationCount = steps;
+//         knight.className = "walkLeftAnim";
+//         // background.style.left = xLoc + "px"; 
+//         pos = xLoc;
+//     }
+//     else{
+//         knight.style.transition = steps + "s";
+//         //  background.style.transition = steps + "s";
+//         knight.style.animationIterationCount = steps;
+//         knight.className = "walkRightAnim";
+//         // background.style.left = xLoc + "px"; 
+//          pos = xLoc;
+//     }
+
+//   setTimeout(()=>{knight.className = " ";},steps*1000);
+
+//   return steps;
+// }
+
+
+
+
+/* input */
+
+ var backPos = 2;
+ var TimePos = 2;
+ var Jpos = 0;
+ var stepDone = 1;
+
+
+document.onkeydown = function (e) {
+
+    if( e.keyCode == 9){
+        gameOptionMenuMaket.classList.toggle("show");
+        console.log("tab");
+    }
+
+    // Rmove
+
+
+    if( e.keyCode == 39 && backPos > -3000 ){
+        if(stepDone == 1){
+           
+         backPos = backPos - 10;
+        knight.className = "walkRightAnim";
+        background.style.left = backPos + "px";
+        auwalk.play();
+        
+
+         Jpos = backPos;
+          encounter(backPos,-2398);
+         
+        
+       }
+       
+     }
+
+     // Lmove
+     
+     else if( e.keyCode == 37  && backPos < +550 ){
+        if(stepDone == 1){
+         
+         backPos = backPos + 10;
+        knight.className = "walkLeftAnim";
+        background.style.left = backPos + "px";
+        auwalk.play();
+
+
+        Jpos = backPos;
+         encounter(backPos,-2398);
+
+         
+
+        }
+     }
+
+     //jumpLeft
+
+    else if( e.keyCode == 83 && backPos < +550 ){
+        if(stepDone == 1){
+            stepDone = 0;
+         Jpos = Jpos + 100;
+         aujump.play();
+         knight.className = "LjumpAnim";
+         knight.classList.toggle("transition");
+         background.classList.toggle("transition");
+        background.style.left =  Jpos + "px";
+        knight.style.transform = "translateX(-50px) translateY(-100px)";
+
+        setTimeout(()=>{
+            knight.style.transform = "translateX(-50px) translateY(0px)";
+        },400);
+        
+        setTimeout(() => {
+            knight.className = " ";
+            background.className = " ";
+            stepDone = 1;
+        }, 800);
+
+        backPos = Jpos;
+         encounter(Jpos,-2398);
+
+       }
+    }
+    
+    //jumpRight
+
+    else  if( e.keyCode == 68 && backPos > -3000 ){
+        if(stepDone == 1){
+            stepDone = 0;
+        Jpos = Jpos -100;
+         aujump.play();
+         knight.className = "RjumpAnim";
+         knight.classList.toggle("transition");
+        background.classList.toggle("transition");
+        background.style.left = Jpos + "px";
+        knight.style.transform = "translateX(50px) translateY(-100px)";
+
+        setTimeout(()=>{
+            knight.style.transform = "translateX(50px) translateY(0px)";
+        },400);
+        
+        setTimeout(() => {
+            knight.className = " ";
+            stepDone = 1;
+            background.className = " ";
+        }, 800);
+
+        backPos = Jpos;
+        encounter(Jpos,-2398);
+
+      }
+
+    }
+
+}
+
+
+/* encounter */
+
+var Encount = 0;
+var hp = 500;
+
+function encounter(x1pos,x2pos){
+   var x1 = x1pos;
+   var x2 = x2pos;
+
+   var xdistance = Math.abs(x1 - x2);
+    
+    if (  xdistance < 40 && sosk.style.display != "none"){
+        // Encount = 1;
+        hp = hp - 20;
+        var HPe = hp;  
+    }
+
+
+    if(HPe == 400){
+        healthpoint.style.width = "160px";
+        audamageknight.play();
+    }
+    if(HPe == 300){
+        healthpoint.style.width = "120px";
+        audamageknight.play();
+    }
+    if(HPe == 200){
+        healthpoint.style.width = "80px";
+        audamageknight.play();
+    }
+    if(HPe == 100){
+        healthpoint.style.width = "40px";
+        audamageknight.play();
+    }
+
+    if(HPe < 200){
+        knight.style.background = "url(gif/Chars/noHpGif1.0.gif) no-repeat 50% 40%";
+        knight.style.backgroundSize = "300%";
+    }
+
+    if (HPe > 200){
+        knight.style.background = "url(gif/Chars/standGif5.0.gif) no-repeat 50% 20%";
+        knight.style.backgroundSize = "250%";
+    }
+
+    if( HPe == 0 ){
+        healthpoint.style.width = "0px";
+         stepDone = 0;
+         audeathknight.play();
+         knight.style.background = "url(gif/Chars/deathGif1.0.gif) no-repeat 50% 20%";
+         knight.style.backgroundSize = "300%";
+
+        setTimeout(()=>{
+             gameOptionMenuMaket.classList.toggle("show");
+        },2000);
+         
+    }
+
+}
+
+    
+
+document.onkeyup = function (e) {
+
+    // attack
+
+     if( e.keyCode == 88 ){
+         if(stepDone == 1){
+            stepDone = 0;
+           
+  var xDistan = Math.abs(backPos + 2358);
+
+       if (  xDistan < 50 && sosk.style.display != "none"){
+        console.log("are");
+        setTimeout(()=>{ auSoskDeath.play();},500);
+               setTimeout(()=>{
+                console.log("tamam");
+                   sosk.style.display = "none";
+               },1000);
+          }
+
+        knight.className = "attackAnim";
+        auattack.play();
+        setTimeout(() => {
+            knight.className = " ";
+            stepDone = 1;
+        }, 400);
+
+
+
+      }
+        // knight.className = " ";
+        
+    }
+
+    // Rmove
+
+   else  if( e.keyCode == 39){
+
+        knight.className = "  ";
+        
+     }
+
+     // Lmove
+          
+     else if( e.keyCode == 37){
+       
+        knight.className = " ";
+        
+        }
+
+    }
+
+</script>
+</html>
